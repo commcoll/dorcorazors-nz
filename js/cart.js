@@ -24,8 +24,8 @@
     'c-e6':   { name: 'EVE 6 refill cartridges x 4',        price: 1799,  img: 'images/eve-6-cart-4.jpg' }
   };
   var SHIPPING = 700;          // standard tracked courier
-  var SHIPPING_RURAL = 1100;   // rural delivery surcharge, chosen at checkout
-  var SHIPPING_RURAL_RED = 500; // rural surcharge once free shipping applies
+  var SHIPPING_RURAL = 1200;   // rural delivery, chosen at checkout
+  var SHIPPING_RURAL_RED = 700; // rural delivery once free shipping applies
   var FREE_FROM = 3000;        // free standard delivery from $30
 
   function money(c) { return '$' + (c / 100).toFixed(2); }

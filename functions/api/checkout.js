@@ -25,8 +25,8 @@ const CATALOGUE = {
 
 const RATE_STANDARD = 'shr_1UCTWBLgI1sZykgo49hFRftZ'; // Tracked Courier  $7.00
 const RATE_FREE     = 'shr_1UCTWCLgI1sZykgonqfRLrVy'; // Free Shipping    $0.00
-const RATE_RURAL    = 'shr_1UCTWCLgI1sZykgoZTAdaqpX'; // Rural Delivery  $11.00
-const RATE_RURAL_RED= 'shr_1UCTWDLgI1sZykgodJMgVXKf'; // Rural Delivery   $5.00 (over threshold)
+const RATE_RURAL    = 'shr_1UjlAALgI1sZykgo3Uw6CwkR'; // Rural Delivery  $12.00
+const RATE_RURAL_RED= 'shr_1UjlABLgI1sZykgohIXsgvNL'; // Rural Delivery   $7.00 (over threshold)
 const FREE_SHIPPING_FROM = 3000;                      // $30.00 subtotal
 
 const json = (body, status = 200) =>
