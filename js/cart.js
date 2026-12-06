@@ -136,7 +136,7 @@
     var shortfall = FREE_FROM - subtotal;
 
     var progress = free
-      ? '<p class="ship-earned">✓ Your order qualifies for free standard delivery</p>'
+      ? '<p class="ship-earned">✓ Your order qualifies for free standard delivery (Metro areas only)</p>'
       : '<p class="ship-progress">Spend ' + money(shortfall) + ' more for free standard delivery</p>';
 
     host.innerHTML =
